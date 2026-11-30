@@ -1,0 +1,10 @@
+packages:
+  - "modules/*"
+  - "tools/*"
+  - "packages/*"
+  - "apps/*"
+
+# Hoisted node_modules (one flat tree), as Expo's monorepo guide suggests when isolated installs cause trouble: the
+# isolated layout's .pnpm/<name>@<version>_<hash>/node_modules/<name> folders pushed React Native's C++ build paths
+# past Windows' 260-character limit (react-native-worklets, 272 characters, 2026-11-20)
+nodeLinker: hoisted

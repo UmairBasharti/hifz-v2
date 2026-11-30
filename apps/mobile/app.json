@@ -1,0 +1,58 @@
+{
+  "expo": {
+    "name": "HifzAI",
+    "slug": "hifzai",
+    "scheme": "hifzai",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "android": {
+      "package": "com.hifzai.app",
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#0F766E",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#FFFFFF",
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 160
+        }
+      ],
+      "./plugins/with-shared-debug-keystore.js",
+      "./plugins/with-low-memory-gradle.js",
+      "./plugins/with-debuggable-release.js",
+      "./plugins/with-android-8-minimum.js",
+      "./plugins/with-long-path-cmake.js",
+      "./plugins/with-local-pack-server.js",
+      [
+        "expo-audio",
+        {
+          "enableBackgroundPlayback": true
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#0F766E"
+        }
+      ],
+      "expo-localization"
+    ],
+    "extra": {
+      "packBaseUrl": "https://urhotvwfxpbyzuubtlej.supabase.co/storage/v1/object/public/packs"
+    }
+  }
+}

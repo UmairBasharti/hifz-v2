@@ -1,0 +1,31 @@
+{
+  "name": "@hifzai/harness",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Phase 0 harness: runs Quran Lab's TajweedFormer SDK on recordings and checks the data it ships",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "model-info": "node --env-file-if-exists=.env src/cli.ts model-info",
+    "sample-clips": "node --env-file-if-exists=.env src/cli.ts sample-clips",
+    "transcribe": "node --env-file-if-exists=.env src/cli.ts transcribe",
+    "reference-check": "node --env-file-if-exists=.env src/cli.ts reference-check",
+    "evaluate": "node src/cli.ts evaluate",
+    "regress": "node src/cli.ts regress",
+    "engine-vectors": "node src/cli.ts engine-vectors",
+    "benchmark": "node --env-file-if-exists=.env src/cli.ts benchmark",
+    "typecheck": "tsc -p .",
+    "test": "node --test \"test/**/*.test.ts\""
+  },
+  "dependencies": {
+    "@hifzai/engine": "workspace:*",
+    "@hifzai/quran-data": "workspace:*",
+    "@quran-lab/tajweedformer": "4.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.5",
+    "typescript": "7.0.2"
+  }
+}

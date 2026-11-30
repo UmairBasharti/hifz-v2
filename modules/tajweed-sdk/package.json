@@ -1,0 +1,12 @@
+{
+  "name": "tajweed-sdk",
+  "version": "0.1.0",
+  "private": true,
+  "description": "HifzAI's bridge to Quran Lab's TajweedFormer Android SDK: model preparation, strategy A capture (own microphone, continuous across takes), settled tokens and heads per chunk, mic level and in-memory replay",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "peerDependencies": {
+    "expo": "*",
+    "react-native": "*"
+  }
+}

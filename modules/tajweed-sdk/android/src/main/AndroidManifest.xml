@@ -1,0 +1,26 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+  <!-- Strategy A: our own AudioRecord on the VOICE_RECOGNITION source (ARCHITECTURE §4.3) -->
+  <uses-permission android:name="android.permission.RECORD_AUDIO" />
+  <!-- getConnection: Wi-Fi or mobile data, read from Android without asking Quran Lab -->
+  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+  <!-- Downloads keep going with the app in the background (DownloadService.kt, ROADMAP F9) -->
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+  <application>
+    <service
+      android:name="com.hifzai.tajweedsdk.DownloadService"
+      android:exported="false"
+      android:foregroundServiceType="dataSync" />
+    <!-- Share: hands the learner's recording (made only when they tap Share) to the app they pick (RecordingFile.kt) -->
+    <provider
+      android:name="com.hifzai.tajweedsdk.RecordingFileProvider"
+      android:authorities="${applicationId}.recordings"
+      android:exported="false"
+      android:grantUriPermissions="true">
+      <meta-data
+        android:name="android.support.FILE_PROVIDER_PATHS"
+        android:resource="@xml/hifzai_recording_paths" />
+    </provider>
+  </application>
+</manifest>

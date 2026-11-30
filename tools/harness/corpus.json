@@ -1,0 +1,314 @@
+{
+  "about": "Takes that `pnpm regress` replays through the engine (MASTER_PLAN #10, ALIGNMENT_ENGINE §9.2). Each run is a saved take in out/runs (transcribe --save-heads), kept on this machine only. Correct takes may not get more reds than their baseline; seeded-mistake takes list the words that must be red (mustBeRed) and the correct words that must not be (mustNotBeRed), at Standard. A take may also seed swaps (swap): those words are expected as their look-alike (packages/quran-data build-lookalikes), so the correct recitation becomes a swap such as 62:8/9 that must be red. Baselines measured 2026-11-27 on engine 0.2.0 (Stage 1), then engine 0.2.1 (Stage 2 review: amber needs the word gate, a start heard but not decoded, held sounds, the gate at a written stop); maxAmber and gateMustPass guard against false flags (the owner's rule); the 0.1.0 baselines of 2026-11-26 are in MASTER_PLAN §9. Two joined takes (scripts/splice.py: the fast Al-Kahf take, a pause, then a stretch of another take of the owner) check saying a marked word again: liveMustBeClean words must end clean as the app scores them, and a slip said again must stay red. Replays use the speed Auto, the app's default (2026-11-27).",
+  "takes": [
+    {
+      "run": "take-20261119-170314",
+      "range": "105-114",
+      "note": "Owner, Phase 0, normal pace, road noise",
+      "maxRedPer100": {
+        "lenient": 0,
+        "standard": 0,
+        "strict": 0
+      },
+      "maxWrong": 0,
+      "maxSkipped": 0,
+      "maxAdded": 0,
+      "maxAmber": {
+        "lenient": 0,
+        "standard": 1,
+        "strict": 5
+      },
+      "gateMustPass": [
+        "105:4:1"
+      ]
+    },
+    {
+      "run": "baqarah-285-286",
+      "range": "2:285-286",
+      "note": "Owner, a little fast, with the isti'adha",
+      "maxRedPer100": {
+        "lenient": 0,
+        "standard": 0,
+        "strict": 0
+      },
+      "maxWrong": 0,
+      "maxSkipped": 0,
+      "maxAdded": 0,
+      "maxAmber": {
+        "lenient": 0,
+        "standard": 3,
+        "strict": 4
+      },
+      "gateMustPass": [
+        "2:286:49"
+      ]
+    },
+    {
+      "run": "four-quls",
+      "range": "112-114,109",
+      "note": "Owner, slow; recited in this order",
+      "maxRedPer100": {
+        "lenient": 0,
+        "standard": 0,
+        "strict": 0
+      },
+      "maxWrong": 0,
+      "maxSkipped": 0,
+      "maxAdded": 0,
+      "maxAmber": {
+        "lenient": 0,
+        "standard": 0,
+        "strict": 0
+      }
+    },
+    {
+      "run": "kahf-1-20",
+      "range": "18:1-20",
+      "note": "Owner, normal pace. 18:14:15 إِلَـٰهًا said after a stutter (ʾilā ʾilāha): clean since the stutter fix",
+      "maxRedPer100": {
+        "lenient": 0,
+        "standard": 0,
+        "strict": 0
+      },
+      "maxWrong": 0,
+      "maxSkipped": 0,
+      "maxAdded": 0,
+      "maxAmber": {
+        "lenient": 1,
+        "standard": 4,
+        "strict": 14
+      },
+      "gateMustPass": [
+        "18:14:15"
+      ]
+    },
+    {
+      "run": "kahf-1-20",
+      "range": "18:1-20",
+      "note": "Seeded swaps on the owner's correct take: يَعْمَلُونَ expected as يَعْلَمُونَ (18:2), أَعْلَمُ as أَعْمَلُ (18:19), the 62:8/9 kind",
+      "swap": [
+        "18:2:10",
+        "18:19:18"
+      ],
+      "mustBeRed": [
+        "18:2:10",
+        "18:19:18"
+      ]
+    },
+    {
+      "run": "kahf-medium-speed",
+      "range": "18:1-12",
+      "note": "Owner, medium speed, Recorder app (2026-11-27)",
+      "maxRedPer100": {
+        "lenient": 0,
+        "standard": 0,
+        "strict": 0
+      },
+      "maxAmber": {
+        "lenient": 0,
+        "standard": 0,
+        "strict": 1
+      },
+      "maxWrong": 0,
+      "maxSkipped": 0,
+      "maxAdded": 0
+    },
+    {
+      "run": "kahf-fast",
+      "range": "18:1-12",
+      "note": "Owner, very fast; may hold slips. 18:12:2 بَعَثْنَـٰهُمْ red: no \"hum\" heard, probably a real slip",
+      "maxRedPer100": {
+        "lenient": 0.8,
+        "standard": 0.8,
+        "strict": 0.8
+      },
+      "maxAmber": {
+        "lenient": 1,
+        "standard": 3,
+        "strict": 6
+      },
+      "maxWrong": 0,
+      "maxSkipped": 0,
+      "maxAdded": 0,
+      "gateMustPass": [
+        "18:5:8"
+      ]
+    },
+    {
+      "run": "jumuah",
+      "range": "62",
+      "note": "Owner, all of Al-Jumuah with the Bismillah. 62:8:1 a real slip (\"wa l-inna\", said again), an added hesitation in 62:6; 62:5:8 red only when the whole take is scored at the end, not live. The owner said the yaa of 62:9:1",
+      "maxRedPer100": {
+        "lenient": 0.57,
+        "standard": 0.57,
+        "strict": 0.57
+      },
+      "mustNotBeRed": [
+        "62:9:1",
+        "62:5:11"
+      ],
+      "maxAmber": {
+        "lenient": 0,
+        "standard": 0,
+        "strict": 6
+      },
+      "maxWrong": 1,
+      "maxSkipped": 0,
+      "maxAdded": 1,
+      "gateMustPass": [
+        "62:5:11"
+      ]
+    },
+    {
+      "run": "jumuah",
+      "range": "62",
+      "note": "Seeded swap on the owner's correct take: تَعْمَلُونَ (62:8) expected as تَعْلَمُونَ",
+      "swap": [
+        "62:8:18"
+      ],
+      "mustBeRed": [
+        "62:8:18"
+      ]
+    },
+    {
+      "run": "splice-fix-two",
+      "range": "18:1-13",
+      "note": "Owner's fast Al-Kahf 1-12 (18:12:2 red, no 'hum'; 18:12:3 amber), then after a pause his correct 'ba'athnahum li-na'lama' from the medium-speed take (93.6-96.3 s): python -I scripts/splice.py splice-fix-two kahf-fast kahf-medium-speed 94480 96320",
+      "liveMustBeClean": [
+        "18:12:2",
+        "18:12:3"
+      ]
+    },
+    {
+      "run": "splice-slip-again",
+      "range": "18:1-13",
+      "note": "The same fast take, then its own 'thumma ba'athna' (no 'hum') said again: the slip must stay red. python -I scripts/splice.py splice-slip-again kahf-fast kahf-fast 62320 63480",
+      "mustBeRed": [
+        "18:12:2"
+      ]
+    },
+    {
+      "run": "start-jumuah-62-9",
+      "range": "62:8-11",
+      "note": "The owner's Al-Jumu'ah take from 62:9 (python -I scripts/splice.py start start-jumuah-62-9 jumuah 89200) with the range starting at 62:8: the start is found, 62:8 stays unrecited (#61). The cut drops the 'ya' of 62:9:1, hence its red",
+      "maxRedPer100": {
+        "standard": 1.75
+      },
+      "maxWrong": 0,
+      "maxSkipped": 0
+    },
+    {
+      "run": "mulk-1c",
+      "range": "67",
+      "note": "The owner's Al-Mulk 1-15 on Build 1c, saved with Save (recordings/owner-20261127-build1b/mulk-1c.m4a): مِن at 67:3:11 red, then said again; on the phone it stayed red, in this replay of the saved (compressed) copy it is corrected. Watch it with the phone's word log (Build 1d)",
+      "liveMustBeClean": [
+        "67:3:11"
+      ]
+    },
+    {
+      "run": "yasin-1d",
+      "range": "36:1-12",
+      "note": "The owner's Ya-Sin 1-12 on Build 1d (saved with Save): يسٓ's 'sin' was red, the ن after the six-count ī held in the timing head but decoded by no head; said again it is corrected",
+      "liveMustBeClean": [
+        "36:1:1"
+      ]
+    },
+    {
+      "run": "cut-yasin-36-1",
+      "range": "36:1-12",
+      "note": "The same take stopped before the repeat (python -I scripts/splice.py cut cut-yasin-36-1 yasin-1d 14000): يسٓ said once, correctly, must not be red",
+      "mustNotBeRed": [
+        "36:1:1"
+      ]
+    },
+    {
+      "run": "family-asr",
+      "range": "103",
+      "note": "A family member (recordings/family2-20261129/asr), her own phone recording replayed on the PC: an older, non-native voice, recited correctly. Every word followed and the hidden-words gate passes every try (2026-11-30)",
+      "maxRedPer100": {
+        "lenient": 0,
+        "standard": 0,
+        "strict": 0
+      },
+      "maxAmber": {
+        "lenient": 0,
+        "standard": 0,
+        "strict": 1
+      },
+      "maxWrong": 0,
+      "maxSkipped": 0,
+      "maxAdded": 0,
+      "gateMustPass": [
+        "103:1:1",
+        "103:2:1",
+        "103:2:2",
+        "103:2:3",
+        "103:2:4",
+        "103:3:1",
+        "103:3:2",
+        "103:3:3"
+      ]
+    },
+    {
+      "run": "qadr",
+      "range": "97",
+      "note": "A family member (recordings/family2-20261129/qadr). Real slips: she went from 97:1 straight to 97:3 twice before saying 97:2, and said only \"sha\" for 97:3:6. Words shown: 97:3:6 skipped; 97:3:3 is wrong at first and ends clean once said again. Hidden (Normal): 97:2:1 and 97:3:6 must fail (2026-11-30)",
+      "maxRedPer100": {
+        "lenient": 0,
+        "standard": 0,
+        "strict": 0
+      },
+      "maxAmber": {
+        "lenient": 0,
+        "standard": 0,
+        "strict": 2
+      },
+      "maxWrong": 1,
+      "maxSkipped": 1,
+      "maxAdded": 0,
+      "mustBeRed": [
+        "97:3:6"
+      ],
+      "gateMustFail": [
+        "97:2:1",
+        "97:3:6"
+      ]
+    },
+    {
+      "run": "nas-falaq-slip",
+      "range": "114",
+      "note": "The owner, Build 17, An-Nās in Ayah by ayah with words shown (recordings/owner-20261130/nas-falaq-slip.wav, saved from the app). A real slip, fixed: \"بِرَبِّ الْفَلَقِ مِن شَرِّ مَا خَلَقَ\" in 114:1, then back to the start and \"بِرَبِّ النَّاسِ\". The added mark after 114:1:3 shows while the slip stands and is cleared by the fix; the take ends clean (2026-11-30)",
+      "maxRedPer100": {
+        "lenient": 0,
+        "standard": 0,
+        "strict": 0
+      },
+      "maxAmber": {
+        "lenient": 0,
+        "standard": 0,
+        "strict": 0
+      },
+      "maxWrong": 0,
+      "maxSkipped": 0,
+      "maxAdded": 0
+    },
+    {
+      "run": "nas-falaq-thrice",
+      "range": "114",
+      "note": "The owner, Build 18, An-Nās in Ayah by ayah with words shown (recordings/owner-20261130/nas-falaq-thrice.wav). A real slip: \"…بِرَبِّ الْفَلَقِ\" three times and Al-Falaq 1–3 twice, then back to \"بِرَبِّ النَّاسِ\". 114:1:4 must be shown as a different word at once (differentSaid, ~1 s after the first الْفَلَقِ) and end corrected; the take ends clean (2026-11-30)",
+      "maxRedPer100": {
+        "lenient": 0,
+        "standard": 0,
+        "strict": 0
+      },
+      "maxAmber": {
+        "lenient": 0,
+        "standard": 0,
+        "strict": 0
+      },
+      "maxWrong": 0,
+      "maxSkipped": 0,
+      "maxAdded": 0
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+// Quran Lab's Android SDK behind an Expo module. The apps key is read at build time and never reaches JavaScript or git:
+// from the QURANLAB_KEY environment variable, or from apps/mobile/quranlab.properties (git-ignored, AGENTS.md rule 11).
+plugins {
+  id 'com.android.library'
+  id 'expo-module-gradle-plugin'
+}
+
+group = 'com.hifzai.tajweedsdk'
+version = '0.1.0'
+
+def readQuranLabKey() {
+  def fromEnvironment = System.getenv('QURANLAB_KEY')
+  if (fromEnvironment) return fromEnvironment
+  def keyFile = new File(rootProject.projectDir.parentFile, 'quranlab.properties')
+  if (!keyFile.isFile()) return ''
+  def properties = new Properties()
+  keyFile.withInputStream { properties.load(it) }
+  def key = properties.getProperty('QURANLAB_KEY', '')
+  return key.contains('paste_your') ? '' : key
+}
+
+android {
+  namespace 'com.hifzai.tajweedsdk'
+  defaultConfig {
+    versionCode 1
+    versionName '0.1.0'
+    buildConfigField 'String', 'QURANLAB_KEY', "\"${readQuranLabKey()}\""
+  }
+  buildFeatures {
+    buildConfig true
+  }
+  lintOptions {
+    abortOnError false
+  }
+}
+
+dependencies {
+  // Pinned exactly (AGENTS.md §4)
+  implementation 'ai.quranlab:tajweedformer:4.0.3'
+  implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.2'
+}

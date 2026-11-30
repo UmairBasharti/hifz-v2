@@ -1,0 +1,21 @@
+{
+  "name": "@hifzai/engine",
+  "version": "0.3.4",
+  "private": true,
+  "description": "Phase 1: HifzAI's recitation engine (Tracker, Scorer, Pace, Policy). Pure TypeScript, no platform APIs",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p .",
+    "test": "node --test \"test/**/*.test.ts\""
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.5",
+    "typescript": "7.0.2"
+  }
+}

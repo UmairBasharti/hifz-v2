@@ -1,0 +1,3 @@
+# Copy to local.properties (git-ignored). Android Studio also writes sdk.dir here; keep that line.
+# The Android "apps" key from sdk.quranlab.ai, registered for the application id com.hifzai.app
+QURANLAB_KEY=qlk_v1_paste_your_android_key_here

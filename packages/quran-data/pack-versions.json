@@ -1,0 +1,121 @@
+{
+  "note": "Written by build-app-data: the version each juz pack is published under (its folder on the server) and the fingerprint of its files. A juz keeps its version while its files are unchanged (MUSHAF_DATA §8.2).",
+  "juzs": {
+    "1": {
+      "version": "31c47ef3150d",
+      "fingerprint": "a335df9d023f1cc9571f20f3333bc9fc821a0a60977bbef5b75b09bcc2590a4c"
+    },
+    "2": {
+      "version": "31c47ef3150d",
+      "fingerprint": "d349112751d93de2fb528d9686fba8ef9dc85d9b08639353cc092678d48e9e30"
+    },
+    "3": {
+      "version": "31c47ef3150d",
+      "fingerprint": "5a08fa494644fa1417ecb7d17689b6a5f5eddc4ae5aa9802b063f9c1019231c4"
+    },
+    "4": {
+      "version": "31c47ef3150d",
+      "fingerprint": "4c97020538aa011c7db144352f26232918d6b91c6ddcb9e6c6173ead04be925e"
+    },
+    "5": {
+      "version": "31c47ef3150d",
+      "fingerprint": "befade07942dc44cd168ec849e4834a4fe10a383fa8bfa351819b6a74325446f"
+    },
+    "6": {
+      "version": "31c47ef3150d",
+      "fingerprint": "ed803bdbf10e26f34b4194e400669f05a52cec66591abc1cb1d1d29d2d1af09b"
+    },
+    "7": {
+      "version": "31c47ef3150d",
+      "fingerprint": "0f286491080094ae521f2b29b61260c0aec71af6a4e8ddb822f903393d1e0205"
+    },
+    "8": {
+      "version": "31c47ef3150d",
+      "fingerprint": "a2fbfe69337d1b8daf7f5f4b2a1be0b8017f50aaf8de4f943b52c6d8bc89417f"
+    },
+    "9": {
+      "version": "31c47ef3150d",
+      "fingerprint": "f5dc476bb3ea7c9d19a9aaf8a3c66ebe990f4084370fdfdd8cc8f35d07d682fd"
+    },
+    "10": {
+      "version": "31c47ef3150d",
+      "fingerprint": "4614a9f1455e1bb12f998e21f12b8054ccfcfbb00d246c9f64556afa64a05627"
+    },
+    "11": {
+      "version": "31c47ef3150d",
+      "fingerprint": "0ccc7604014d11b24df20273fb9a691e3bd7e44a0abe8fd2789d357f468f76d9"
+    },
+    "12": {
+      "version": "31c47ef3150d",
+      "fingerprint": "e16af53be285384f62da823875485bde618f5e73b1045b52c073540b2dab122a"
+    },
+    "13": {
+      "version": "31c47ef3150d",
+      "fingerprint": "cba04c25f5423d24a17b286bc8dbfec827d88d1f39f91a00d9f2d36d79d7aef1"
+    },
+    "14": {
+      "version": "31c47ef3150d",
+      "fingerprint": "df89923828d57afb02748772ba281311c83e3925e75713e1c236bd54cf424652"
+    },
+    "15": {
+      "version": "31c47ef3150d",
+      "fingerprint": "147a34e5057994fa64455ad48f68965982f9154e76e89806f320edc5556b228e"
+    },
+    "16": {
+      "version": "31c47ef3150d",
+      "fingerprint": "cffc7da57d5a9b22fae803c33da8d04f6cbee18525d4eff89dbc5527db2c80a0"
+    },
+    "17": {
+      "version": "31c47ef3150d",
+      "fingerprint": "4b7324118e1aaeab14ceeac4d4bd9fff5c2010bad5c4c5e3e6e536e14ba3fab0"
+    },
+    "18": {
+      "version": "31c47ef3150d",
+      "fingerprint": "201032f404ca3ea49aec03cbf7f0c3847cecdd0d82fdb8db9fdc9f6c76e269d9"
+    },
+    "19": {
+      "version": "31c47ef3150d",
+      "fingerprint": "77a7fe2d302225f0cae11856ec5cbb69ea8dd5b86e74b6f4d1bbc7b85bd3665b"
+    },
+    "20": {
+      "version": "31c47ef3150d",
+      "fingerprint": "934174dc4326986ef9376ba79daf14d7f6000d3964ff61b0f1e7d985ecdae491"
+    },
+    "21": {
+      "version": "31c47ef3150d",
+      "fingerprint": "c37cb22ce2b49a08c423ab364623605b0a40c74ce5819e900035ae7297a3747a"
+    },
+    "22": {
+      "version": "31c47ef3150d",
+      "fingerprint": "19018e5644603adb8a1add69b6b553df19c55f0b11d71349b75f1425079e2852"
+    },
+    "23": {
+      "version": "31c47ef3150d",
+      "fingerprint": "c97bdc3d9e1c13d74a413ae575c54adadbda4f85246fb1d9510acce4788264fc"
+    },
+    "24": {
+      "version": "31c47ef3150d",
+      "fingerprint": "8f7cdf551306ee28ec989ba05d9accfa5ce5e7b7883e8a2990249e03469f6151"
+    },
+    "25": {
+      "version": "31c47ef3150d",
+      "fingerprint": "f30f33b71e7f8bb55665944bc83f341d7c93f69d47d2492ccf01a93221ddfc52"
+    },
+    "26": {
+      "version": "31c47ef3150d",
+      "fingerprint": "15d9b1d6f6089343e061e9c9d4a3ab594dafb6a3773b4dc29302e52e6746a2ef"
+    },
+    "27": {
+      "version": "31c47ef3150d",
+      "fingerprint": "9c5357327194e86b8ce94f07bc8e8ebc8bc6e67daf00d63004d14cca28c996cb"
+    },
+    "28": {
+      "version": "31c47ef3150d",
+      "fingerprint": "e920426ac1fd29656750c4b7f2e909f3ec1928c835f061354c6acd96ac8647d0"
+    },
+    "29": {
+      "version": "31c47ef3150d",
+      "fingerprint": "8ba225276d82b47926221b1527dbe0a59e2ce6ca881261b006d28639512be7ed"
+    }
+  }
+}
