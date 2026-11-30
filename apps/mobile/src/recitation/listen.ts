@@ -803,8 +803,12 @@ function lastStartedBefore(timeline: TimedWord[], nowMs: number): number {
   return found;
 }
 
-// "1:05": a duration in minutes and seconds
+// "1:05", or "1:15:03" from an hour on: a duration in hours, minutes and seconds (owner, 2026-12-01: an hour long
+// surah showed "75:03" in the play bar)
 export function clockOf(ms: number): string {
   const seconds = Math.max(0, Math.floor(ms / 1000));
-  return `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, '0')}`;
+  const hours = Math.floor(seconds / 3600);
+  const minutes = Math.floor((seconds % 3600) / 60);
+  const rest = String(seconds % 60).padStart(2, '0');
+  return hours > 0 ? `${hours}:${String(minutes).padStart(2, '0')}:${rest}` : `${minutes}:${rest}`;
 }

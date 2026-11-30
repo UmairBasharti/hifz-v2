@@ -1,7 +1,7 @@
 # @hifzai/quran-data
 
 Builds HifzAI's offline Quran data (Ḥafṣ ʿan ʿĀṣim, Madani Uthmani) and links every word to the model's reference
-units. Spec: [docs/MUSHAF_DATA.md](../../docs/MUSHAF_DATA.md) (§8 for this build). The full order, from a fresh clone
+units. The full order, from a fresh clone
 to the app's data, is in the [README](../../README.md#3-build-the-quran-data).
 
 ```powershell

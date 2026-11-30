@@ -2,7 +2,7 @@
 
 HifzAI's recitation engine: it decides where the learner is and what to mark. Pure TypeScript, with no React and
 no platform APIs, so the same code runs in the app, a web Worker, Node tests and the harness. The spec is
-[docs/ALIGNMENT_ENGINE.md](../../docs/ALIGNMENT_ENGINE.md); §12 lists what this version (0.2.0, Stage 1) does and measured.
+The engine follows each word and judges it; each rule is explained in the code comments.
 
 | Module | Job |
 |---|---|

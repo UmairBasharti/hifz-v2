@@ -4,7 +4,6 @@ A bare Kotlin app that measures Quran Lab's TajweedFormer SDK on a real phone: d
 start, latency, battery and heat, take restart gap. **Throwaway:** it never grows into the product
 (that will be `apps/mobile`, an Expo app).
 
-How to build, run it and read its logs: [docs/PHASE0.md](../../docs/PHASE0.md), steps 1, 3, 5 and 6.
 
 - Key: `local.properties` → `QURANLAB_KEY=qlk_v1_…` (see `local.properties.example`). Git-ignored.
 - Application id `com.hifzai.app` (the key is bound to it). Namespace `com.hifzai.trial`.

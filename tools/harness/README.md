@@ -4,7 +4,6 @@ Runs Quran Lab's TajweedFormer web/Node SDK (`@quran-lab/tajweedformer`, pinned 
 It reads what the model ships with and what it hears in recordings. In Phase 1 it becomes the audio
 regression tool for the engine (ALIGNMENT_ENGINE §9.2).
 
-Setup and the Phase 0 checks it answers: [docs/PHASE0.md](../../docs/PHASE0.md).
 
 ```powershell
 copy .env.example .env      # then fill in the desktop key and app id

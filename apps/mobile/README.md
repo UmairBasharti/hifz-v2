@@ -2,7 +2,6 @@
 
 The HifzAI app (Expo SDK 58, a development build, not Expo Go). Phase 2 starts with Juz ʿAmma (surahs 78–114):
 Memorize mode on the Madani Mushaf (QCF v2, the 1421 AH print), live word reveal, red marks, the hint ladder, the mic level and "▶ Me".
-Specs: [docs/UI_UX_SPEC.md](../../docs/UI_UX_SPEC.md), capture design [docs/ARCHITECTURE.md](../../docs/ARCHITECTURE.md) §4.3.
 
 ## Once
 

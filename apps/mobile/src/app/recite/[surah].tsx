@@ -34,7 +34,7 @@ import { ayahNumberLabel, needsDownload, pageShapeFor, surahForStyle } from '../
 import { INDOPAK_FAMILY, loadIndoPakFont } from '../../data/indopak';
 import { loadJuzs, usePackStatuses } from '../../data/packs';
 import { RecitationController } from '../../recitation/controller';
-import { ListenController } from '../../recitation/listen';
+import { ListenController, clockOf } from '../../recitation/listen';
 import type { AyahRange, RecitationView, WordView } from '../../recitation/controller';
 import { prepareModel, readyModel, useModelState } from '../../recitation/model';
 import type { ModelState } from '../../recitation/model';
@@ -1193,10 +1193,9 @@ function RecordingActions({ replay }: { replay: Replay }) {
   );
 }
 
-// "1:05": a duration as minutes and seconds
+// "1:05", or "1:15:03" from an hour on: the same clock as Listen's
 function clockTime(milliseconds: number): string {
-  const seconds = Math.floor(milliseconds / 1000);
-  return `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, '0')}`;
+  return clockOf(milliseconds);
 }
 
 // Saves where to continue (Home's Continue card): after a finished session, the ayah after it or the next surah; after
